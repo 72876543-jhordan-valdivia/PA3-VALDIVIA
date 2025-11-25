@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- METADATOS -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sitio académico sobre videojuegos indies con imágenes adaptativas, SVG y diseño responsive.">
+  <meta name="author" content="Jhordams Spencer Valdivia Quenta">
+  <meta name="keywords" content="videojuegos indies, HTML5, CSS3, responsive, SVG, image map">
+  <meta name="theme-color" content="#0b0f1a">
+  <meta property="og:title" content="IndieBits | Inicio">
+  <meta property="og:description" content="Sitio académico sobre videojuegos indies con imágenes adaptativas, SVG y diseño responsive.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
+  <link rel="icon" href="img/favicon.ico">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>IndieBits | Inicio</title>
+
+  <!-- JavaScript del proyecto -->
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ENCABEZADO UNIFICADO -->
+  <header class="header" role="banner">
+    <div class="wrap">
+      <a href="index.html" class="brand" aria-label="Ir a inicio">
+        <img src="svg/logo.svg" alt="Logo del sitio IndieBits" width="128" height="36">
+        <span>IndieBits</span>
+      </a>
+      <nav aria-label="principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="galeria.html">Catálogo</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="main wrap" style="max-width: var(--max); margin: 0 auto;">
+
+    <!-- PRESENTACIÓN -->
+    <section class="contenedor section-2">
+      <div class="texto-principal">
+        <h1>Videojuegos Indies: creatividad sin límites</h1>
+        <p>
+          Bienvenidos a esta humilde página, llena de pasión por los videojuegos.
+          Sumérgete en este mundo con noticias relacionadas a este arte infravalorado.
+          Esta página está en desarrollo, así que cuéntanos cómo podemos mejorarla.
+          ¡Un saludo y gracias! (^_^)/</p>
+        <a href="galeria.html" class="btn">Ver catálogo</a>
+      </div>
+
+      <figure class="banner">
+        <img src="img/banner_indie.png" alt="Banner de videojuegos indies" style="width:100%; height:auto;">
+      </figure>
+    </section>
+
+    <!-- TABLA DE JUEGOS -->
+    <section class="contenedor section-3">
+      <h2>Lanzamientos indie destacados</h2>
+      <table>
+        <caption>Lista de juegos indie con género y sinopsis</caption>
+        <thead>
+          <tr>
+            <th scope="col">Juego</th>
+            <th scope="col">Género</th>
+            <th scope="col">Sinopsis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Peak</td>
+            <td>Aventura</td>
+            <td>Explora cumbres heladas y resuelve acertijos ambientales para desenterrar secretos antiguos.</td>
+          </tr>
+          <tr>
+            <td>Hollow Knight: Silksong</td>
+            <td>Metroidvania</td>
+            <td>Secuela muy esperada: combates ágiles, biomas nuevos y la protagonista Hornet con un estilo más vertical.</td>
+          </tr>
+          <tr>
+            <td>Expedition 33</td>
+            <td>RPG narrativo</td>
+            <td>Un viaje por un mundo en ruinas para romper un ciclo de destrucción; decisiones que impactan al grupo.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- TIENDA Y CARRITO (INTERACTIVO CON JAVASCRIPT) -->
+    <section id="tienda" class="contenedor section-4 seccion-tienda">
+      <h2>Tienda IndieBits</h2>
+      <p>
+        Agrega algunos juegos indies al carrito para probar la interactividad con JavaScript.
+        Aquí se usan funciones, clases, arrays, mapas y manejo de eventos.
+      </p>
+
+      <div class="layout-tienda">
+        <!-- FILTROS / BUSCADOR -->
+        <aside class="panel-filtros">
+          <label for="buscar-juego" class="label-buscar">Buscar juego</label>
+          <input type="search" id="buscar-juego" placeholder="¿Qué juego buscas?">
+
+          <p class="mensaje-oferta">
+            Oferta relámpago termina en
+            <span id="contador-oferta">24:00:00</span> ⏱️
+          </p>
+        </aside>
+
+        <!-- CATÁLOGO -->
+        <section class="catalogo">
+          <h3>Catálogo</h3>
+          <div id="lista-juegos" class="grid-juegos"></div>
+        </section>
+
+        <!-- CARRITO -->
+        <section class="carrito">
+          <header class="carrito-header">
+            <h3>Tu carrito de compras <span id="badge-carrito" class="badge">0</span></h3>
+          </header>
+
+          <ul id="items-carrito" class="lista-carrito"></ul>
+
+          <p class="carrito-total">
+            Total: <span id="total-carrito">S/ 0.00</span>
+          </p>
+
+          <button id="btn-vaciar" class="btn btn-secundario">Vaciar carrito</button>
+        </section>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer role="contentinfo">
+    <div class="wrap">
+      <p>© 2025 IndieBits — Jhordams Spencer Valdivia Quenta.</p>
+      <p>Diseño Web - Universidad Continental</p>
+    </div>
+  </footer>
+
+</body>
+</html>

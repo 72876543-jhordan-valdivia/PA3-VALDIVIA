@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- METADATOS BÁSICOS -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Catálogo con figuras, figcaption, filtros CSS, image map e imágenes adaptativas de temática indie." />
+  <meta name="author" content="Estudiante" />
+  <meta name="keywords" content="videojuegos indies, HTML5, CSS3, responsive, SVG, image map" />
+  <meta name="theme-color" content="#0b0f1a" />
+  <meta property="og:title" content="IndieBits | Catálogo" />
+  <meta property="og:description" content="Catálogo con figuras, figcaption, filtros CSS, image map e imágenes adaptativas de temática indie." />
+  <meta property="og:type" content="website" />
+
+  <!-- ICONOS & ESTILOS -->
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
+  <link rel="icon" href="img/favicon.ico">
+  <link rel="stylesheet" href="css/styles.css" />
+  <title>IndieBits | Catálogo</title>
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="header" role="banner">
+    <div class="wrap">
+      <a href="index.html" class="brand" aria-label="Ir a inicio">
+        <img src="svg/logo.svg" alt="Logo del sitio IndieBits" width="128" height="36" />
+        <span>IndieBits</span>
+      </a>
+      <nav class="menu" aria-label="principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="galeria.html" aria-current="page">Catálogo</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="main wrap" style="max-width: var(--max); margin: 0 auto;">
+
+    <!-- SECCIÓN: CATÁLOGO -->
+    <section class="contenedor section-1 card" aria-labelledby="gal">
+      <h1 id="gal">Catálogo Indie</h1>
+      <p>En este apartado podrás ver entradas actuales y estrenos recientes.</p>
+
+      <div class="grid" role="list">
+        <figure role="listitem">
+          <img src="img/galeria-1.jpg" alt="Hollow Knight: Silksong" loading="lazy">
+          <figcaption>
+            <strong>Hollow Knight: Silksong</strong> — Estreno de los más esperados de los últimos años.
+          </figcaption>
+        </figure>
+
+        <figure role="listitem">
+          <img src="img/galeria-2.jpg" alt="Expedition 33" loading="lazy">
+          <figcaption>
+            <strong>Expedition 33</strong> — Un pequeño equipo demostrando cómo hacer un RPG con carácter.
+          </figcaption>
+        </figure>
+
+        <figure role="listitem">
+          <img src="img/galeria-3.jpg" alt="Peak" loading="lazy">
+          <figcaption>
+            <strong>Peak</strong> — Nadie esperaba mucho y terminó sorprendiendo en ventas.
+          </figcaption>
+        </figure>
+
+        <figure role="listitem">
+          <img src="img/galeria-4.jpg" alt="Celeste" loading="lazy">
+          <figcaption>
+            <strong>Celeste</strong> — Uno de los mejores apartados artísticos dentro del género de plataformas.
+          </figcaption>
+        </figure>
+
+        <!-- Ejemplo de imagen adaptativa: -->
+        <figure role="listitem">
+          <picture>
+            <source srcset="img/imagen-1024.jpg" media="(min-width: 900px)">
+            <source srcset="img/imagen-640.jpg" media="(min-width: 500px)">
+            <img src="img/imagen-320.jpg" alt="Demostración adaptativa indie" width="640" height="360">
+          </picture>
+          <figcaption>
+            <strong>Blasphemous II:</strong> Obra maestra 10/10.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: IMAGE MAP -->
+    <section class="contenedor section-2 card" aria-labelledby="mapa">
+      <h2 id="mapa">Imagen interactiva </h2>
+
+      <div class="map-wrap">
+        <img
+          src="img/mapa.jpg"
+          alt="Mapa interactivo con áreas a Inicio, Catálogo y Contacto"
+          usemap="#sitio"
+          width="1024"
+          height="512">
+        <div class="area-tip">💡 Prueba las 3 zonas</div>
+
+        <map name="sitio">
+          <area shape="rect" coords="50,80,350,220" href="index.html"   alt="Ir a Inicio"   title="Inicio">
+          <area shape="rect" coords="370,80,690,220" href="galeria.html" alt="Ver Catálogo"  title="Catálogo">
+          <area shape="rect" coords="710,80,980,220" href="contacto.html" alt="Ir a Contacto" title="Contacto">
+        </map>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer role="contentinfo">
+    <div class="wrap">
+      <p>&copy; 2025 IndieBits — Jhordams Spencer Valdivia Quenta.</p>
+      <p>Diseño Web - Universidad Continental</p>
+    </div>
+  </footer>
+
+</body>
+</html>
